@@ -1,1 +1,1 @@
-## Accuracy and behaviour of the MeerKAT primary beams presented here.
+## Accuracy of the PB at various frequencies
